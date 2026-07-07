@@ -1,0 +1,6 @@
+[submodule "GA_Conversion2"]
+	path = GA_Conversion2
+	url = git@github.com:ericx5/GA_Conversion.git
+[submodule "InteractiveArrangement"]
+	path = InteractiveArrangement
+	url = git@github.com:ericx5/InteractivePipingArrangement.git

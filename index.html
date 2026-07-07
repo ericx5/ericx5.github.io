@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ericx5 · Portfolio</title>
+  <meta name="description" content="Interactive engineering demos: ship general-arrangement conversion and interactive piping arrangement." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>ericx5</h1>
+    <p class="subtitle">Interactive engineering &amp; ship-design demos</p>
+  </header>
+
+  <main>
+    <p class="intro">
+      Select a topic to open the live demo. Each project is a self-contained
+      interactive 3D application.
+    </p>
+
+    <nav class="menu" aria-label="Projects">
+      <a class="card" href="./GA_Conversion2/">
+        <span class="card-tag">Project 01</span>
+        <h2>GA Conversion</h2>
+        <p>Convert general-arrangement drawings into interactive 3D models,
+           with PDF/section extraction powered by a SAM3 backend.</p>
+        <span class="card-cta">Open demo →</span>
+      </a>
+
+      <a class="card" href="./InteractiveArrangement/">
+        <span class="card-tag">Project 02</span>
+        <h2>Interactive Piping Arrangement</h2>
+        <p>Explore and optimise pipe routing in 3D, minimising pipe cost with
+           heuristic pathfinding based on Ha et al. (2023).</p>
+        <span class="card-cta">Open demo →</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer>
+    <p>Built with <a href="https://threejs.org/">three.js</a> ·
+       <a href="https://github.com/ericx5">github.com/ericx5</a></p>
+  </footer>
+</body>
+</html>
